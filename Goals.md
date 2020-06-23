@@ -1,3 +1,5 @@
+# 2020-2021
+
 1. Joomla 4 Launch  **** This is extremely important and we need all hands on deck.  It should be a world event, and we don't want it to go unnoticed ****
 * > Work on a strategy for brand positioning (see point 4)
 * > Announcement of Joomla 4 release worldwide
