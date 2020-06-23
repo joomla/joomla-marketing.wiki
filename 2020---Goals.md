@@ -6,7 +6,6 @@
 * > Joomla 4 Newsletter will be sent out prior to a new release
 * > Garner more subscribers. (see point 4)
 * > To make this more effective in this newsletter we will include news about Joomla 3.9.x until support is over
-* > Since there is no general newsletter a section for general Joomla news will be included
 
 3. Web traffic – 
 
