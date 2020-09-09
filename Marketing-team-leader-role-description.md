@@ -26,3 +26,5 @@
 - Be able to accept new ideas and opinions as well as put forward their own ideas and opinions
 - Have a good eye for detail
 - Communicate clearly
+
+[See full responsibilities here] https://www.opensourcematters.org/organisation/directors/policies/296-team-leader-responsibilities-policy.html
